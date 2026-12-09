@@ -797,128 +797,6 @@ nav.menu-open .hamburger span:nth-child(3){transform:translateY(-7px) rotate(-45
   <div class="scrollcue">SCROLL</div>
 </div>
 
-<!-- ロナ -->
-<section id="rona">
-  <div class="rona-sec reveal">
-    <img src="site_assets/rona_b.webp" alt="案内役ロナ">
-    <div class="rona-txt">
-      <div class="eyebrow" style="text-align:left">YOUR GUIDE</div>
-      <h2>案内役、ロナ。</h2>
-      <p>ロナは、GURiN Worldを歩く旅の案内役。<br>その名は、膨大なデータ量を表す言葉から。<br>01空間を自在に遊びながら、<br>今のあなたへ、ぴったりな一節を。</p>
-      <!-- 重複メモ（内部用・非表示）：#entrances の「受け取る／今日のロナメッセージ」カードと導線が重複。
-           2026-07-18 maki指示により、両方の経路をそのまま残す（ロナ経由／今日の入口から直接、の2導線として共存） -->
-      <a class="rona-link" href="https://gurin.world/rona.html" target="_blank">今日のロナメッセージへ →</a>
-    </div>
-  </div>
-</section>
-
-<!-- 世界地図 -->
-<section id="map">
-  <div class="eyebrow reveal">WORLD MAP ｜ PHASE 1</div>
-  <h2 class="reveal">新しい世界の、<br class="br-sp">はじめ方。</h2>
-  <p class="lead reveal">WORLD MAPは、まだ育っている。<br>光る珠に触れてみてください。</p>
-  <div class="map-wrap reveal">
-    <img class="mapimg" src="site_assets/world_full.webp" alt="GURiN World 全景">
-    <!-- 夜の都市／金水河／マボロシ世界の3ピンは、STEP2の決定により「土地」表示から一旦外しました。
-         これらは作品・シリーズ・記事として、後日 適切な門・施設・経路へ再接続します（今回は未着手）。 -->
-    <!-- 四方の門：世界の羅針盤。方角名だけを常時静かに表示し、テーマ一覧はホバー時の短い補足に留める。
-         補足の開く向きのみ、地図の内側へ収まるよう方向クラスを追加（位置・大きさ・色・テーマ文言は無変更） -->
-    <div class="pin gate gate-east" style="left:50%;top:6%">
-      <div class="jewel"></div><div class="pin-name">東の門</div>
-      <div class="label"><small>世界観・宇宙・文明・哲学・思想・教育</small></div>
-    </div>
-    <div class="pin gate gate-south" style="left:93%;top:50%">
-      <div class="jewel"></div><div class="pin-name">南の門</div>
-      <div class="label"><small>お金・仕事・事業・AI・テクノロジー</small></div>
-    </div>
-    <div class="pin gate gate-west" style="left:50%;top:94%">
-      <div class="jewel"></div><div class="pin-name">西の門</div>
-      <div class="label"><small>人間関係・親子・夫婦・友人・恋愛</small></div>
-    </div>
-    <div class="pin gate gate-north" style="left:7%;top:50%">
-      <div class="jewel"></div><div class="pin-name">北の門</div>
-      <div class="label"><small>身体・呼吸・食・健康・老い・病・死</small></div>
-    </div>
-    <!-- GURiN Archive｜世界の書庫：旧「マボロシ世界」ピンの位置・色（--violet）をそのまま流用。
-         施設名を門と同じ常時表示スタイルへ。状態表示はホバーのまま -->
-    <div class="pin archive" style="left:60%;top:56%">
-      <div class="jewel"></div><div class="pin-name">GURiN Archive</div>
-      <div class="label"><small>世界の書庫・一部開架</small></div>
-    </div>
-    <!-- 構築中／準備中の施設：施設名を門と同じ常時表示スタイルへ。状態表示はホバーのまま -->
-    <!-- GURiN BOOKS：空の源泉。ゴールド。#books へ（2026-11-20『宇宙のクラウド』を一度はずし、3冊に） -->
-    <a class="pin books" href="#books" style="left:33%;top:9%">
-      <div class="jewel"></div><div class="pin-name">GURiN BOOKS</div>
-      <div class="label"><small class="soon">2027年1月 刊行</small></div>
-    </a>
-    <!-- 個人セッション：ターコイズ。session.html へ -->
-    <a class="pin session" href="session.html" style="left:80%;top:24%">
-      <div class="jewel"></div><div class="pin-name">個人セッション</div>
-      <div class="label"><small>受け取った世界を、自らの現実へ</small></div>
-    </a>
-  </div>
-  <!-- 世界の外へ続く経路：地図直下・凡例より先に表示。第一フェーズはnote・Xのみ。
-       将来、音声・動画などの経路も増設予定 -->
-  <div class="map-external reveal">
-    <span>世界の外へ続く経路</span><a href="https://note.com/gurin_q01" target="_blank">note ↗</a><a href="https://gurin01shift.substack.com" target="_blank" rel="noopener">Substack ↗</a>
-  </div>
-  <div class="map-legend reveal">
-    <span><i style="background:var(--platinum)"></i>四方の門</span>
-    <span><i style="background:var(--gold)"></i>GURiN BOOKS（2027年1月から刊行）</span>
-    <span><i style="background:var(--turquoise)"></i>個人セッション</span>
-    <span><i style="background:var(--violet)"></i>GURiN Archive（一部開架）</span>
-  </div>
-  <!-- 三施設の循環（内部メモ・非表示）：夢幻ラボで生まれる → GURiN Archiveに蓄積される →
-       GURiN Academyで体系化・実践へ → 実践から生まれた問いが夢幻ラボへ戻る。
-       GA ShiftingはGURiN Academy内包の中核プログラムとして扱い、今回は独立ピンにしない。
-       個人セッションは 2026-08-28 に独立ピンとして実装（session.html へ）。宇宙のクラウドも空の源泉として追加（#books へ）。 -->
-</section>
-
-
-
-<!-- 今日の入口 -->
-<section id="entrances">
-  <div class="eyebrow reveal">TODAY'S ENTRANCE</div>
-  <h2 class="reveal">今日の、入口。</h2>
-  <p class="lead reveal">測る。見つめる。見つける。<br>今のあなたに合う入口から、どうぞ。</p>
-  <p class="entrance-link reveal"><a href="sekai.html">この世界は幻・仮想現実の入口</a></p>
-  <div class="entrances">
-    <a class="ent e-observe reveal" href="https://gurin.world/maboroshi.html" target="_blank" rel="noopener noreferrer">
-      <img class="ent-pop" src="site_assets/ov_maboroshi.png?v=20261120" alt="幻度チェックシートの画面" loading="lazy"><div class="scene"></div><div class="fog"></div><div class="life"></div>
-      <div class="body"><div class="verb">測る</div><div class="title-row"><span class="title-accent title-accent-turquoise"></span><h3>幻度チェックシート</h3></div><p>今の世界が、どんなふうに映っているのかを見る入口。</p></div>
-    </a>
-    <a class="ent e-money reveal" href="https://gurin.world/okane.html" target="_blank" rel="noopener noreferrer">
-      <img class="ent-pop" src="site_assets/ov_okane.png?v=20261120" alt="お金のマボロシチェックシートの画面" loading="lazy"><div class="scene"></div><div class="fog"></div><div class="life"></div>
-      <div class="body"><div class="verb">見つめる</div><div class="title-row"><span class="title-accent title-accent-gold"></span><h3>お金のマボロシ<wbr>チェックシート</h3></div><p>お金と〇〇、結びつけていませんか？</p></div>
-    </a>
-    <a class="ent e-monster reveal" href="https://gurin.world/shindan.html" target="_blank" rel="noopener noreferrer">
-      <img class="ent-pop" src="site_assets/ov_monster.png?v=20261120" alt="モンスター ソントク" loading="lazy"><div class="scene"></div><div class="fog"></div><div class="life"></div>
-      <div class="body"><div class="verb">見つける</div><div class="title-row"><span class="title-accent title-accent-turquoise"></span><h3>モンスター診断</h3></div><p>今、あなたの中にいるモンスターを知る。</p></div>
-    </a>
-  </div>
-</section>
-
-<div class="line-feature">
-  <a class="line-feature-image" href="https://gurin01shift.substack.com" target="_blank" rel="noopener noreferrer" aria-label="メールで特典を受け取る（無料）">
-    <img src="site_assets/mail-tokuten-banner.jpg?v=20261021" alt="メールで届く、GURiNの世界の入口。登録で『未来のガイドブック』と『黄金瞑想法』をプレゼント">
-  </a>
-  <p class="line-feature-text">GURiN BOOKS（電子書籍）の発売など、旬のお知らせをメールでお届けします。登録すると、『未来のガイドブック』と『黄金瞑想法』（PDF＋音声）をお渡しします。<br><a href="https://gurin01shift.substack.com" target="_blank" rel="noopener noreferrer">▶ 無料でメールを受け取る</a></p>
-</div>
-
-<!-- GURiN Worldとは -->
-<section id="whatis">
-  <div class="about-world reveal">
-    <div class="eyebrow">WHAT IS GURiN WORLD</div>
-    <h2>世界は、<br class="br-sp">あなたの内側にある。</h2>
-    <p>この世界は、<br>意識を通して映し出される、マボロシ世界。</p>
-    <p>見つめるたび、見え方が変わり、<br>ほどけるたび、新しい道が現れる。</p>
-    <p>GURiN Worldは、<br>その世界を歩き、創造していくための入口です。</p>
-    <div class="core-line">どの世界観から、起動しますか？</div>
-  </div>
-</section>
-
-
-
 <!-- GURiN BOOKS：書物の入口（2026-07-27 追加／2026-11-20『宇宙のクラウド』を一度はずし、3冊の仮表紙に。表紙＝Kuuの仮→本番はゼイラス）。旧表紙 book_uchu-no-cloud_cover_portrait.webp は残す -->
 <section id="books">
   <div class="eyebrow reveal">GURiN BOOKS</div>
@@ -956,12 +834,42 @@ nav.menu-open .hamburger span:nth-child(3){transform:translateY(-7px) rotate(-45
 
 
 
-<div class="line-feature">
-  <a class="line-feature-image" href="https://gurin01shift.substack.com" target="_blank" rel="noopener noreferrer" aria-label="メールで特典を受け取る（無料）">
-    <img src="site_assets/mail-tokuten-banner.jpg?v=20261021" alt="メールで届く、GURiNの世界の入口。登録で『未来のガイドブック』と『黄金瞑想法』をプレゼント">
-  </a>
-  <p class="line-feature-text">GURiN BOOKS（電子書籍）の発売など、旬のお知らせをメールでお届けします。登録すると、『未来のガイドブック』と『黄金瞑想法』（PDF＋音声）をお渡しします。<br><a href="https://gurin01shift.substack.com" target="_blank" rel="noopener noreferrer">▶ 無料でメールを受け取る</a></p>
-</div>
+<!-- 今日の入口 -->
+<section id="entrances">
+  <div class="eyebrow reveal">TODAY'S ENTRANCE</div>
+  <h2 class="reveal">今日の、入口。</h2>
+  <p class="lead reveal">測る。見つめる。見つける。<br>今のあなたに合う入口から、どうぞ。</p>
+  <p class="entrance-link reveal"><a href="sekai.html">この世界は幻・仮想現実の入口</a></p>
+  <div class="entrances">
+    <a class="ent e-observe reveal" href="https://gurin.world/maboroshi.html" target="_blank" rel="noopener noreferrer">
+      <img class="ent-pop" src="site_assets/ov_maboroshi.png?v=20261120" alt="幻度チェックシートの画面" loading="lazy"><div class="scene"></div><div class="fog"></div><div class="life"></div>
+      <div class="body"><div class="verb">測る</div><div class="title-row"><span class="title-accent title-accent-turquoise"></span><h3>幻度チェックシート</h3></div><p>今の世界が、どんなふうに映っているのかを見る入口。</p></div>
+    </a>
+    <a class="ent e-money reveal" href="https://gurin.world/okane.html" target="_blank" rel="noopener noreferrer">
+      <img class="ent-pop" src="site_assets/ov_okane.png?v=20261120" alt="お金のマボロシチェックシートの画面" loading="lazy"><div class="scene"></div><div class="fog"></div><div class="life"></div>
+      <div class="body"><div class="verb">見つめる</div><div class="title-row"><span class="title-accent title-accent-gold"></span><h3>お金のマボロシ<wbr>チェックシート</h3></div><p>お金と〇〇、結びつけていませんか？</p></div>
+    </a>
+    <a class="ent e-monster reveal" href="https://gurin.world/shindan.html" target="_blank" rel="noopener noreferrer">
+      <img class="ent-pop" src="site_assets/ov_monster.png?v=20261120" alt="モンスター ソントク" loading="lazy"><div class="scene"></div><div class="fog"></div><div class="life"></div>
+      <div class="body"><div class="verb">見つける</div><div class="title-row"><span class="title-accent title-accent-turquoise"></span><h3>モンスター診断</h3></div><p>今、あなたの中にいるモンスターを知る。</p></div>
+    </a>
+  </div>
+</section>
+
+<!-- GURiN Worldとは -->
+<section id="whatis">
+  <div class="about-world reveal">
+    <div class="eyebrow">WHAT IS GURiN WORLD</div>
+    <h2>世界は、<br class="br-sp">あなたの内側にある。</h2>
+    <p>この世界は、<br>意識を通して映し出される、マボロシ世界。</p>
+    <p>夢幻（ゆめまぼろし）も友とせよ<br>世界の果ても同じ世なり<br>我が心に映す世が最高であれ</p>
+    <p style="font-size:.85em;opacity:.8">── 宇宙のクラウドからの一節</p>
+    <p>GURiN Worldは、<br>その世界を歩き、創造していくための入口です。</p>
+  </div>
+</section>
+
+
+
 <!-- ═══ 個人セッション（2026-08-29 新設・GURiN指示）｜宇宙のクラウド → ここ → GURiN紹介 ═══ -->
 <section id="session">
   <div class="eyebrow reveal">GURiN SESSION</div>
@@ -971,7 +879,7 @@ nav.menu-open .hamburger span:nth-child(3){transform:translateY(-7px) rotate(-45
   <div class="session-panel reveal">
     <div class="sp-left">
       <p class="sp-core">人間界を、脱出する。</p>
-      <p class="sp-lede">幻を知った、その先へ。<br>世界観が変わると、現実が変わる。</p>
+      <p class="sp-lede">世界観が変わると、現実が変わる。</p>
       <p class="sp-text">これまでの価値観や常識から、<br>新たな水平線へ渡っていきます。</p>
     </div>
     <div class="sp-right">
@@ -1000,6 +908,80 @@ nav.menu-open .hamburger span:nth-child(3){transform:translateY(-7px) rotate(-45
     <p class="maboroshist-line">マボロシストは、超リアリスト。</p>
     <a class="more" href="https://note.com/gurin_q01/n/n5650a46ddccd" target="_blank" rel="noopener noreferrer">GURiNについて ↗</a>
   </div>
+</section>
+
+
+
+<!-- ロナ -->
+<section id="rona">
+  <div class="rona-sec reveal">
+    <img src="site_assets/rona_b.webp" alt="案内役ロナ">
+    <div class="rona-txt">
+      <div class="eyebrow" style="text-align:left">YOUR GUIDE</div>
+      <h2>案内役、ロナ。</h2>
+      <p>ロナは、GURiN Worldを歩く旅の案内役。<br>その名は、膨大なデータ量を表す言葉から。<br>01空間を自在に遊びながら、<br>今のあなたへ、ぴったりな一節を。</p>
+      <!-- 重複メモ（内部用・非表示）：#entrances の「受け取る／今日のロナメッセージ」カードと導線が重複。
+           2026-07-18 maki指示により、両方の経路をそのまま残す（ロナ経由／今日の入口から直接、の2導線として共存） -->
+      <a class="rona-link" href="https://gurin.world/rona.html" target="_blank">今日のロナメッセージへ →</a>
+    </div>
+  </div>
+</section>
+
+<!-- 世界地図 -->
+<section id="map">
+  <div class="eyebrow reveal">WORLD MAP ｜ PHASE 1</div>
+  <h2 class="reveal">新しい世界の、<br class="br-sp">はじめ方。</h2>
+  <p class="lead reveal">光る珠に触れてみてください。</p>
+  <div class="map-wrap reveal">
+    <img class="mapimg" src="site_assets/world_full.webp" alt="GURiN World 全景">
+    <!-- 夜の都市／金水河／マボロシ世界の3ピンは、STEP2の決定により「土地」表示から一旦外しました。
+         これらは作品・シリーズ・記事として、後日 適切な門・施設・経路へ再接続します（今回は未着手）。 -->
+    <!-- 四方の門：世界の羅針盤。方角名だけを常時静かに表示し、テーマ一覧はホバー時の短い補足に留める。
+         補足の開く向きのみ、地図の内側へ収まるよう方向クラスを追加（位置・大きさ・色・テーマ文言は無変更） -->
+    <div class="pin gate gate-east" style="left:50%;top:6%">
+      <div class="jewel"></div><div class="pin-name">東の門</div>
+      <div class="label"><small>世界観・宇宙・文明・哲学・思想・教育</small></div>
+    </div>
+    <div class="pin gate gate-south" style="left:93%;top:50%">
+      <div class="jewel"></div><div class="pin-name">南の門</div>
+      <div class="label"><small>お金・仕事・事業・AI・テクノロジー</small></div>
+    </div>
+    <div class="pin gate gate-west" style="left:50%;top:94%">
+      <div class="jewel"></div><div class="pin-name">西の門</div>
+      <div class="label"><small>人間関係・親子・夫婦・友人・恋愛</small></div>
+    </div>
+    <div class="pin gate gate-north" style="left:7%;top:50%">
+      <div class="jewel"></div><div class="pin-name">北の門</div>
+      <div class="label"><small>身体・呼吸・食・健康・老い・病・死</small></div>
+    </div>
+    <!-- GURiN Archive｜世界の書庫：旧「マボロシ世界」ピンの位置・色（--violet）をそのまま流用。
+         施設名を門と同じ常時表示スタイルへ。状態表示はホバーのまま -->
+    <!-- 構築中／準備中の施設：施設名を門と同じ常時表示スタイルへ。状態表示はホバーのまま -->
+    <!-- GURiN BOOKS：空の源泉。ゴールド。#books へ（2026-11-20『宇宙のクラウド』を一度はずし、3冊に） -->
+    <a class="pin books" href="#books" style="left:33%;top:9%">
+      <div class="jewel"></div><div class="pin-name">GURiN BOOKS</div>
+      <div class="label"><small class="soon">2027年1月 刊行</small></div>
+    </a>
+    <!-- 個人セッション：ターコイズ。session.html へ -->
+    <a class="pin session" href="session.html" style="left:80%;top:24%">
+      <div class="jewel"></div><div class="pin-name">個人セッション</div>
+      <div class="label"><small>受け取った世界を、自らの現実へ</small></div>
+    </a>
+  </div>
+  <!-- 世界の外へ続く経路：地図直下・凡例より先に表示。第一フェーズはnote・Xのみ。
+       将来、音声・動画などの経路も増設予定 -->
+  <div class="map-external reveal">
+    <span>世界の外へ続く経路</span><a href="https://note.com/gurin_q01" target="_blank">note ↗</a><a href="https://gurin01shift.substack.com" target="_blank" rel="noopener">Substack ↗</a>
+  </div>
+  <div class="map-legend reveal">
+    <span><i style="background:var(--platinum)"></i>四方の門</span>
+    <span><i style="background:var(--gold)"></i>GURiN BOOKS（2027年1月から刊行）</span>
+    <span><i style="background:var(--turquoise)"></i>個人セッション</span>
+  </div>
+  <!-- 三施設の循環（内部メモ・非表示）：夢幻ラボで生まれる → GURiN Archiveに蓄積される →
+       GURiN Academyで体系化・実践へ → 実践から生まれた問いが夢幻ラボへ戻る。
+       GA ShiftingはGURiN Academy内包の中核プログラムとして扱い、今回は独立ピンにしない。
+       個人セッションは 2026-08-28 に独立ピンとして実装（session.html へ）。宇宙のクラウドも空の源泉として追加（#books へ）。 -->
 </section>
 
 
